@@ -1,0 +1,25 @@
+name: Sugerencia
+description: Una idea para mejorar RobAlert o el widget.
+title: "[Idea] "
+labels: ["sugerencia"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría?
+      description: Cuéntalo como si se lo explicaras a un vecino.
+    validations:
+      required: true
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ¿Para qué te serviría?
+  - type: dropdown
+    id: donde
+    attributes:
+      label: ¿Dónde?
+      options:
+        - La web
+        - Los avisos y correos
+        - El widget para otras webs
+        - Otra cosa

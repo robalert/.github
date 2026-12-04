@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Avisar de un robo
+    url: https://www.robalert.com
+    about: Los avisos de robos se ponen en la web, con el botón «Avisar». Así salen en el mapa.
+  - name: Prensa y colaboraciones
+    url: mailto:contacto@robalert.com
+    about: Escríbenos a contacto@robalert.com.

@@ -1,0 +1,42 @@
+name: Error en el mapa
+description: Un robo mal situado, repetido, que no es un robo o que falta.
+title: "[Mapa] "
+labels: ["error en el mapa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudarnos a que el mapa sea fiable.
+        **No escribas nombres, teléfonos, matrículas ni datos de nadie.** Este formulario es público.
+        Si quieres avisar de un robo que te ha pasado, hazlo en [robalert.com](https://www.robalert.com) con el botón «Avisar».
+  - type: dropdown
+    id: problema
+    attributes:
+      label: ¿Qué pasa?
+      options:
+        - Está en un sitio equivocado
+        - Está repetido
+        - No es un robo
+        - Falta un robo que salió en las noticias
+        - Otra cosa
+    validations:
+      required: true
+  - type: input
+    id: enlace
+    attributes:
+      label: Enlace al robo en RobAlert o a la noticia
+      placeholder: https://www.robalert.com/...
+  - type: input
+    id: lugar
+    attributes:
+      label: Municipio o provincia
+      placeholder: Badalona, Barcelona
+    validations:
+      required: true
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Cuéntanos qué está mal
+      description: Por ejemplo, dónde debería estar o qué noticia lo cuenta.
+    validations:
+      required: true
