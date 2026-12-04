@@ -11,13 +11,17 @@
 
 <p align="center"><sub>Gratis · Sin descargar nada · Castellano, català, euskara, galego, English</sub></p>
 
-<p align="center"><img src="robalert-demo.gif" alt="RobAlert en el móvil" width="320"></p>
+<p align="center"><a href="https://www.robalert.com/mapa"><img src="https://www.robalert.com/api/widget?formato=mapa" alt="Mapa de robos en España de las últimas 24 horas" width="100%"></a><br><sub>Mapa en directo: se actualiza solo cada 10 minutos.</sub></p>
 
 ## Cómo funciona
+
+<img src="robalert-demo.gif" alt="RobAlert en el móvil" width="260" align="right">
 
 1. **Marca tu calle.** Elige tu zona en el mapa y mira qué robos ha habido cerca.
 2. **Te avisamos.** Si roban cerca de tu zona, te llega un aviso y un resumen cada semana.
 3. **Avisa tú, cuando puedas.** Si te roban, cuéntalo desde cualquier móvil u ordenador y ayudas a tus vecinos.
+
+<br clear="right">
 
 <p align="center"><img src="capturas.png" alt="Inicio, mapa y página de Barcelona" width="100%"></p>
 
@@ -26,10 +30,10 @@
 ¿Tienes una web de barrio, una asociación de vecinos o un medio local? Inserta el mapa de tu provincia gratis desde [robalert.com/insertar](https://www.robalert.com/insertar).
 
 ```html
-<iframe src="https://www.robalert.com/widget/barcelona" width="100%" height="420" style="border:0" loading="lazy" title="Robos en Barcelona · RobAlert"></iframe>
+<iframe src="https://www.robalert.com/widget/barcelona" title="Robos en Barcelona (RobAlert)" loading="lazy" style="width:100%;max-width:400px;height:520px;border:0;border-radius:14px"></iframe>
 ```
 
-Cambia `barcelona` por tu provincia (`madrid`, `valencia`, `sevilla`…).
+Cambia `barcelona` por tu provincia (`madrid`, `valencia`, `sevilla`…). Más opciones (JSON, tema oscuro, idiomas) en **[robalert-widget](https://github.com/robalert/robalert-widget)**.
 
 ## Síguenos
 
